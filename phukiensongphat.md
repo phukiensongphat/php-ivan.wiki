@@ -1,3 +1,3 @@
 # Welcome to the php-ivan wiki!
 
-I am new developer, i have website  [link this](http://phukiensongphat.com/chitietsanpham/may-nghe-phat-phap-tung-kinh-giang-kinh-niem-phat-50.html), but i can not share on facebook, when i copy link to comment facebook, images can not found , how can i resolve, thanks you!anybody help me
+I am new developer, i have website  [may nghe phat phap](http://phukiensongphat.com/chitietsanpham/may-nghe-phat-phap-tung-kinh-giang-kinh-niem-phat-50.html), but i can not share on facebook, when i copy link to comment facebook, images can not found , how can i resolve, thanks you!anybody help me
